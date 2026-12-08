@@ -169,7 +169,7 @@ Developed and delivered:
 * 🇨🇩 Swahili
 * 🇨🇩 Lingala
 * 🇷🇼 Kinyarwanda
-* Dutch ongoing
+* 🇩🇪 Dutch ongoing
 
 ---
 
